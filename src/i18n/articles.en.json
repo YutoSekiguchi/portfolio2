@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ipa-super-creator-2025",
+    "title": "MITOU Super Creator Project Profile: PP-Checker",
+    "source": "Innovation Platform Agency (IPA), MITOU Portal",
+    "citation": "MITOU Super Creator Project Profile: PP-Checker. Innovation Platform Agency (IPA), MITOU Portal, June 2026.",
+    "description": "The profile shows PP-Checker in use in programming classes. The creator’s note outlines plans to study how peer assessment affects learning and to bring the system to more classrooms."
+  },
+  {
+    "id": "meiji-pp-undo",
+    "title": "PP-Undo: Editing Handwriting with Pen Pressure",
+    "source": "Meiji University, Graduate School of Advanced Mathematical Sciences",
+    "citation": "PP-Undo and the IPSJ SIG-HCI Student Encouragement Award. Meiji University, Graduate School of Advanced Mathematical Sciences, April 21, 2023.",
+    "description": "Meiji University covered my research on PP-Undo, a method that uses pen pressure to distinguish draft strokes from finished lines so writers can erase a sketch without losing the final drawing."
+  },
+  {
+    "id": "meiji-okidoki",
+    "title": "Okidoki: A Competitive Alarm Clock App",
+    "source": "Meiji University, School of Interdisciplinary Mathematical Sciences",
+    "citation": "Okidoki and the Encouragement Award at the 10th Student Smartphone App Contest. Meiji University, School of Interdisciplinary Mathematical Sciences, December 24, 2022.",
+    "description": "Meiji University featured Okidoki, an alarm clock app I developed with Tatsuya Komatsubara and Kenjiro Ogawa. When the alarm rings, users race one another to complete a physical task that helps them stay awake."
+  },
+  {
+    "title": "Attended the 215th IPSJ SIG-HCI Meeting (HCI215) (Yuto Sekiguchi)",
+    "description": "A report on attending HCI215 at Awaji Yumebutai in November 2025 as a co-author.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Attended the 215th IPSJ SIG-HCI Meeting (HCI215), Nakamura Laboratory Blog, 2026."
+  },
+  {
+    "title": "Presented a premium demo of “PP-Checker 1.5: A Semi-Automated Grading System for Programs Including Standard Output through Collaboration with LLMs” at Interaction 2025 (Yuto Sekiguchi)",
+    "description": "A report on the premium demo of PP-Checker 1.5 at Interaction 2025.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented a premium demo of “PP-Checker 1.5: A Semi-Automated Grading System for Programs Including Standard Output through Collaboration with LLMs” at Interaction 2025, Nakamura Laboratory Blog, 2025."
+  },
+  {
+    "title": "Attended the 211th IPSJ SIG-HCI Meeting (HCI211) (Yuto Sekiguchi)",
+    "description": "A report on attending HCI211 in Okinawa in January 2025 as a co-author.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Attended the 211th IPSJ SIG-HCI Meeting (HCI211), Nakamura Laboratory Blog, 2025."
+  },
+  {
+    "title": "Presented “PP-Checker: An Automated Grading System Coordinating with Large Language Models for Programming Education with Ambiguity” at WISS 2024 (Yuto Sekiguchi)",
+    "description": "A report on presenting PP-Checker at WISS 2024 in Naeba.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented “PP-Checker: An Automated Grading System Coordinating with Large Language Models for Programming Education with Ambiguity” at WISS 2024, Nakamura Laboratory Blog, 2024."
+  },
+  {
+    "title": "Presented a demo of “PP-Undo+: A Handwriting Editing Method Based on Pen Pressure” at WISS 2023 in Yatsugatake (Yuto Sekiguchi)",
+    "description": "A report on the PP-Undo+ demo at WISS 2023 in Yatsugatake.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented a demo of “PP-Undo+: A Handwriting Editing Method Based on Pen Pressure” at WISS 2023 in Yatsugatake, Nakamura Laboratory Blog, 2023."
+  },
+  {
+    "title": "Presented “PPUndo: A Method for Assigning Pen-Pressure Information to Stroke Groups for Pressure-Based Undo and Its Evaluation” at HCI204 in Hokkaido (Yuto Sekiguchi)",
+    "description": "A report on presenting PPUndo at HCI204 in Hokkaido.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented “PPUndo: A Method for Assigning Pen-Pressure Information to Stroke Groups for Pressure-Based Undo and Its Evaluation” at HCI204 in Hokkaido, Nakamura Laboratory Blog, 2023."
+  },
+  {
+    "title": "Presented “Does the Average Color Influence Selection?” at HCII 2023 (Yuto Sekiguchi)",
+    "description": "A report on presenting at HCII 2023 in Copenhagen.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented “Does the Average Color Influence Selection?” at HCII 2023, Nakamura Laboratory Blog, 2023."
+  },
+  {
+    "title": "Presented “PP-Undo: An Undo/Redo Method Based on Stroke Confidence Assigned through Pen-Pressure Control” at HCI201 in Ishigaki (Yuto Sekiguchi)",
+    "description": "A report on presenting PP-Undo at HCI201 in Ishigaki.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented “PP-Undo: An Undo/Redo Method Based on Stroke Confidence Assigned through Pen-Pressure Control” at HCI201 in Ishigaki, Nakamura Laboratory Blog, 2023."
+  },
+  {
+    "title": "Presented “Okidoki” at the 10th Student Smartphone App Contest and received the Encouragement Award (Tatsuya Komatsubara, Yuto Sekiguchi, Kenjiro Ogawa)",
+    "description": "A report on presenting Okidoki at the 10th Student Smartphone App Contest and receiving the Encouragement Award.",
+    "authors": "Tatsuya Komatsubara, Yuto Sekiguchi, Kenjiro Ogawa",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Tatsuya Komatsubara, Yuto Sekiguchi, Kenjiro Ogawa. Presented “Okidoki” at the 10th Student Smartphone App Contest and received the Encouragement Award, Nakamura Laboratory Blog, 2022."
+  },
+  {
+    "title": "Presented “Effects of Three-Option Color Combinations on Choice Behavior” at HCI195 in Awaji (Yuto Sekiguchi)",
+    "description": "A report on presenting research on color combinations and choice behavior at HCI195 in Awaji.",
+    "authors": "Yuto Sekiguchi",
+    "source": "Nakamura Laboratory Blog",
+    "citation": "Yuto Sekiguchi. Presented “Effects of Three-Option Color Combinations on Choice Behavior” at HCI195 in Awaji, Nakamura Laboratory Blog, 2021."
+  }
+]

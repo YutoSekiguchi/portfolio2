@@ -60,14 +60,14 @@
     "tags": ["RA"]
   },
   {
-    "title": "独立行政法人 情報処理推進機構（IPA） 未踏IT人材育成事業",
+    "title": "2025年度 未踏IT人材発掘・育成事業",
     "organization": "独立行政法人 情報処理推進機構（IPA）",
     "location": "Tokyo, Japan",
     "startDate": "2025-06",
     "endDate": "2026-03",
     "url": "https://www.ipa.go.jp/jinzai/mitou/it/2025/gaiyou-tk-3.html",
-    "description": "",
-    "tags": ["未踏"]
+    "description": "プログラミング課題の採点を支援する「PP-Checker」に学生同士の相互評価を取り入れ，動きや描画を伴うプログラムの実行結果も評価できるようにしました．",
+    "tags": ["未踏", "PP-Checker"]
   },
   {
     "title": "SB Intuitions インターンシップ",
@@ -78,6 +78,16 @@
     "url": "",
     "description": "",
     "tags": ["インターンシップ"]
+  },
+  {
+    "title": "MITOU2025 Demo Day（第32回 未踏IT人材発掘・育成事業 成果報告会）登壇",
+    "organization": "情報処理推進機構（IPA）",
+    "location": "Tokyo, Japan",
+    "startDate": "2026-02-23",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/event/seikahoukoku32nd.html",
+    "videoUrl": "https://www.youtube.com/watch?v=JwB3xr5KJMA",
+    "description": "「AIと学習者と教育者の協調によるプログラミング課題の採点システム」と題し，PP-Checkerの開発成果を発表しました．",
+    "tags": ["未踏", "登壇", "PP-Checker"]
   },
   {
     "title": "明治大学総合数理学部 助手",

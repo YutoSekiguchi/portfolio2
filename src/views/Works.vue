@@ -79,15 +79,14 @@ const createPath = (name: string) => {
         class="card"
       >
         <v-card-item class="mb-6">
-          <v-card-title class="text-center text-h5 font-weight-bold">
+          <v-card-title class="text-center text-h5 font-weight-bold text-wrap">
             {{ work.title }}
           </v-card-title>
         </v-card-item>
 
         <v-row class="mb-3">
-          <v-col cols="12" sm="6" class="card-left">
+          <v-col v-if="work.image" cols="12" sm="6" class="card-left">
             <ArticleImage
-              v-if="work.image"
               role="button"
               tabindex="0"
               aria-haspopup="dialog"
@@ -101,10 +100,15 @@ const createPath = (name: string) => {
             />
           </v-col>
 
-          <v-col cols="12" sm="6" class="card-right">
+          <v-col
+            cols="12"
+            :sm="work.image ? 6 : 12"
+            class="card-right"
+            :class="{ 'text-only-work': !work.image }"
+          >
             <p class="description">{{ work.description }}</p>
 
-            <v-row class="open-dialog mt-0 justify-end">
+            <v-row class="open-dialog mt-0 mx-0 justify-end">
               <v-btn
                 class="px-0"
                 variant="text"

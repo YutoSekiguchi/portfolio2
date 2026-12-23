@@ -1,6 +1,9 @@
 import type { Locale } from '@/i18n'
+import type { ArticlesType } from '@/settings/articlesType'
 import type { ExperienceType } from '@/settings/experienceType'
 import type { ProductsType } from '@/settings/productsType'
+import articlesEnglish from './articles.en.json'
+import booksEnglish from './books.en.json'
 import experienceSource from '@/settings/experience.json'
 import experienceEnglish from './experience.en.json'
 import productsEnglish from './products.en.json'
@@ -55,3 +58,14 @@ export const localizeExperience = (
 
 export const localizeExperiences = (experiences: ExperienceType[], locale: Locale) =>
   experiences.map((experience) => localizeExperience(experience, locale))
+
+const mediaEnglish = [...booksEnglish, ...articlesEnglish]
+
+export const localizeArticle = (article: ArticlesType, locale: Locale): ArticlesType => {
+  if (locale === 'ja') return article
+  const translation = mediaEnglish.find((entry) => entry.id === article.id)
+  return translation ? { ...article, ...translation } : article
+}
+
+export const localizeArticles = (articles: ArticlesType[], locale: Locale) =>
+  articles.map((article) => localizeArticle(article, locale))

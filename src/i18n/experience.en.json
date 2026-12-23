@@ -36,16 +36,22 @@
     "tags": ["RA"]
   },
   {
-    "title": "MITOU IT Talent Scout and Development Project, Innovation Platform Agency (IPA)",
+    "title": "FY2025 MITOU Program",
     "organization": "Innovation Platform Agency (IPA)",
-    "description": "",
-    "tags": ["MITOU"]
+    "description": "I added peer assessment to PP-Checker so that students could evaluate the visual output and behavior of one another’s programs.",
+    "tags": ["MITOU", "PP-Checker"]
   },
   {
     "title": "Internship at SB Intuitions",
     "organization": "SB Intuitions",
     "description": "",
     "tags": ["Internship"]
+  },
+  {
+    "title": "Speaker at MITOU2025 Demo Day",
+    "organization": "Innovation Platform Agency (IPA)",
+    "description": "I presented PP-Checker and showed how AI, students, and instructors work together to grade programming assignments.",
+    "tags": ["MITOU", "Talk", "PP-Checker"]
   },
   {
     "title": "Assistant, School of Interdisciplinary Mathematical Sciences, Meiji University",

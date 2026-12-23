@@ -2,15 +2,19 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { useLocale } from '@/i18n'
 import {
+  localizeArticles,
   localizeAward,
   localizeExperiences,
   localizeProducts,
   localizeTag,
 } from '@/i18n/content'
 import Works from '@/settings/works.json'
+import Articles from '@/settings/articles.json'
+import Books from '@/settings/books.json'
 import Products from '@/settings/products.json'
 import Experiences from '@/settings/experience.json'
 import type { WorksType } from '@/settings/worksType'
+import type { ArticlesType } from '@/settings/articlesType'
 import type { ProductsType } from '@/settings/productsType'
 import type { ExperienceType } from '@/settings/experienceType'
 import PaperIcon from '@/components/icon/Paper.vue'
@@ -21,6 +25,10 @@ import LinkIcon from '@/components/icon/Link.vue'
 const { locale, copy } = useLocale()
 
 const worksList = ref<WorksType[]>(Works as WorksType[])
+const mediaSections = computed(() => [
+  { title: copy.value.sections.books, items: localizeArticles(Books, locale.value) },
+  { title: copy.value.sections.articles, items: localizeArticles(Articles, locale.value) },
+].filter((section) => section.items.length))
 const productsList = computed(() =>
   localizeProducts(Products as ProductsType[], locale.value),
 )
@@ -29,21 +37,25 @@ const experienceList = computed(() =>
 )
 
 type DialogSelection =
-  | { kind: 'work'; image?: string; date?: string }
+  | { kind: 'work'; work: WorksType }
+  | { kind: 'article'; url: string }
   | { kind: 'product'; image: string }
 
 const dialogSelection = ref<DialogSelection | null>(null)
 const dialog = ref(false)
 const dialogTrigger = ref<HTMLElement | null>(null)
 
-const dialogContent = computed<WorksType | ProductsType | undefined>(() => {
+const dialogContent = computed<WorksType | ArticlesType | ProductsType | undefined>(() => {
   const selection = dialogSelection.value
   if (!selection) return undefined
 
   if (selection.kind === 'work') {
-    return worksList.value.find(
-      (work) => work.image === selection.image && work.date === selection.date,
-    )
+    return selection.work
+  }
+
+  if (selection.kind === 'article') {
+    return mediaSections.value.flatMap((section) => section.items)
+      .find((article) => article.url === selection.url)
   }
 
   return productsList.value.find((product) => product.image === selection.image)
@@ -54,7 +66,8 @@ const createPath = (name: string) => new URL(`../assets/${name}`, import.meta.ur
 const dialogAsset = computed(() => {
   const selection = dialogSelection.value
   const content = dialogContent.value
-  if (!selection || !content?.image) return undefined
+  if (!selection || !content || selection.kind === 'article') return undefined
+  if (!('image' in content) || !content.image) return undefined
   const directory = selection.kind === 'work' ? 'works' : 'products'
   return createPath(`${directory}/${content.image}.png`)
 })
@@ -67,7 +80,13 @@ const rememberDialogTrigger = () => {
 
 const openWorkDialog = (work: WorksType) => {
   rememberDialogTrigger()
-  dialogSelection.value = { kind: 'work', image: work.image, date: work.date }
+  dialogSelection.value = { kind: 'work', work }
+  dialog.value = true
+}
+
+const openArticleDialog = (article: ArticlesType) => {
+  rememberDialogTrigger()
+  dialogSelection.value = { kind: 'article', url: article.url }
   dialog.value = true
 }
 
@@ -198,7 +217,9 @@ const contentLanguage = (value?: string) => (
     @after-leave="dialogSelection = null"
   >
     <v-card class="detail-dialog">
-      <v-card-title class="headline">{{ copy.common.abstract }}</v-card-title>
+      <v-card-title class="headline text-wrap">
+        {{ dialogSelection?.kind === 'article' ? dialogContent?.title : copy.common.abstract }}
+      </v-card-title>
       <v-img
         v-if="dialogAsset"
         class="dialog-image mx-auto"
@@ -211,6 +232,16 @@ const contentLanguage = (value?: string) => (
       <p class="map-text px-4">{{ dialogContent?.description }}</p>
       <v-card-actions>
         <v-spacer />
+        <v-btn
+          v-if="dialogSelection?.kind === 'article'"
+          color="black"
+          variant="text"
+          :href="dialogSelection.url"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ copy.common.openArticle }}
+        </v-btn>
         <v-btn color="black" variant="text" @click="dialog = false">
           {{ copy.common.close }}
         </v-btn>
@@ -278,7 +309,7 @@ const contentLanguage = (value?: string) => (
           </h5>
           <div
             v-for="(work, index) in subGroup"
-            :key="`${category}-${subGroupName}-${work.image}-${work.date}`"
+            :key="work.citation"
             class="pub-item"
           >
             <div class="pub-main">
@@ -337,6 +368,42 @@ const contentLanguage = (value?: string) => (
           </div>
         </div>
       </template>
+    </div>
+  </v-col>
+
+  <v-col
+    v-for="section in mediaSections"
+    :key="section.title"
+    class="mx-auto" xl="6" md="8" cols="12"
+  >
+    <h5 class="el-title">{{ section.title }}</h5>
+    <div
+      v-for="(article, index) in section.items"
+      :key="article.id"
+      class="pub-item"
+    >
+      <div class="pub-main">
+        <button
+          type="button"
+          class="pub-title pub-title-button"
+          :lang="contentLanguage(article.citation)"
+          :aria-label="`${copy.common.details}: ${article.title}`"
+          aria-haspopup="dialog"
+          @click="openArticleDialog(article)"
+        >
+          {{ index + 1 }}.&nbsp;{{ article.citation }}
+        </button>
+      </div>
+      <div class="pub-icons">
+        <a
+          :href="article.url"
+          :aria-label="`${copy.common.openArticle}: ${article.title}`"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <LinkIcon class="pub-icon" aria-hidden="true" />
+        </a>
+      </div>
     </div>
   </v-col>
 
@@ -419,6 +486,14 @@ const contentLanguage = (value?: string) => (
           {{ formatPeriod(experience.startDate, experience.endDate) }}
         </span>
         <span v-if="experience.location"> · {{ experience.location }}</span>
+        <template v-if="experience.videoUrl">
+          · <a
+            :href="experience.videoUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link"
+          >{{ copy.common.watchTalk }}</a>
+        </template>
       </div>
       <p v-if="experience.description" class="map-text exp-desc">
         {{ experience.description }}

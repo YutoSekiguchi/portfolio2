@@ -8,6 +8,17 @@
   max-width: 1200px;
   .works-main-header {
     @include common.default_main();
+
+    @media (max-width: 599px) {
+      .page-title {
+        width: 100%;
+        padding-inline: 12px;
+        font-size: 2rem;
+      }
+      .search-tag-bar {
+        max-width: none;
+      }
+    }
   }
   .card {
     padding-bottom: 30px;
@@ -26,6 +37,19 @@
   }
   .tags {
     @include common.overflow_tag();
+  }
+  .text-only-work {
+    max-width: 820px;
+    margin-inline: auto;
+
+    .description, .wrap, .tags, .open-dialog {
+      max-width: none;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      row-gap: 8px;
+    }
   }
 }
 

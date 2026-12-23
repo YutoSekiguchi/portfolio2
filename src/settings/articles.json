@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ipa-super-creator-2025",
+    "title": "未踏スーパークリエータのプロジェクト紹介「PP-Checker」",
+    "source": "情報処理推進機構（IPA）未踏ポータル",
+    "date": "2026-06",
+    "url": "https://www.ipa.go.jp/jinzai/mitou/koubo/career/2025/2025-supercreator-20.html",
+    "citation": "未踏スーパークリエータのプロジェクト紹介「PP-Checker」．情報処理推進機構（IPA）未踏ポータル，2026年6月．",
+    "description": "PP-Checkerの操作画面と授業での活用例が掲載されました．「クリエータからひとこと」では，学生同士の相互評価と今後の研究について紹介しています．"
+  },
+  {
+    "id": "meiji-pp-undo",
+    "title": "筆圧を使って手書きの下書きを消せる「PP-Undo」",
+    "source": "明治大学 先端数理科学研究科ニュース",
+    "date": "2023-04-21",
+    "url": "https://www.meiji.ac.jp/ams/info/2023/mkmht0000007ha42.html",
+    "citation": "筆圧を利用した手書き編集手法「PP-Undo」の研究とHCI研究会学生奨励賞の受賞．明治大学 先端数理科学研究科ニュース，2023年4月21日．",
+    "description": "筆圧で線の重要度を記録し，清書を残したまま下書きだけを取り消せる手法「PP-Undo」が，受賞研究として紹介されました．"
+  },
+  {
+    "id": "meiji-okidoki",
+    "title": "起床支援アプリ「Okidoki」",
+    "source": "明治大学 総合数理学部ニュース",
+    "date": "2022-12-24",
+    "url": "https://www.meiji.ac.jp/ims/news/2022/mkmht00000026mn1.html",
+    "citation": "起床支援アプリ「Okidoki」と第10回学生スマートフォンアプリコンテスト奨励賞の受賞．明治大学 総合数理学部ニュース，2022年12月24日．",
+    "description": "小松原達哉さん，小川剣二郎さんと共同開発した「Okidoki」が紹介されました．アラームが鳴ってから体を動かすなどの課題を終えるまでの速さを他の利用者と競い，二度寝を防ぐアプリです．"
+  }
+]
